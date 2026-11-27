@@ -1,0 +1,8 @@
+# Line endings pinned so git autocrlf cannot break the WSL scripts.
+# bash in WSL fails on CRLF (": command not found"); batch files want CRLF.
+*.sh   text eol=lf
+*.py   text eol=lf
+*.bat  text eol=crlf
+*.md   text
+*.xml  text
+*.txt  text

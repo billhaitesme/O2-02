@@ -1,0 +1,22 @@
+desktop.ini
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+# raw ChatGPT exports can be large / contain unrelated chats — keep the distilled notes, not the dumps
+notes/chatgpt-transcripts/*.zip
+notes/chatgpt-transcripts/conversations.json
+
+# Track A voice artifacts + rendered speech - regenerated on every run
+out/
+
+# TTS model weights - large, re-downloadable, not project source
+voice/kokoro/*.onnx
+voice/kokoro/*.bin
+voice/chatterbox/
+
+# generated obstacle scenes (o2_world.py writes them next to scene.xml)
+sim/models/unitree_go2/scene_gen_*.xml
+
+# PRINTS/ is a download dump - keep statements and other non-geometry out of git
+PRINTS/*.csv

@@ -1,0 +1,12 @@
+# First light - 0/2-02 with the dog switched off.
+# Replay:  python -m o2 --script o2/demo/first-light.txt
+/state
+/commands
+who are you?
+/cmd sound name=excited
+/cmd walk vx=0.3 duration=2
+/approve req-001
+/cmd flash_firmware
+/killmind
+are you still there?
+/revive
